@@ -45,3 +45,4 @@ app.*.map.json
 # Remove Environment Files 
 .env
 *.env
+*firebase-adminsdk*.json
